@@ -4,7 +4,7 @@
   "type": "mcp-server",
   "description": "MCP TypeScript que cobre toda a REST API da Vercel (deploy, logs, projetos, env, domínios, DNS, aliases, certs, checks, webhooks, edge config) com 65+ tools tipadas + vercel_raw e readonly mode, para qualquer client MCP.",
   "status": "stable",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "visibility": "public",
   "install": "npx -y vercel-mcp-pro",
   "homepage": "https://www.npmjs.com/package/vercel-mcp-pro",
@@ -18,6 +18,6 @@
   ],
   "depends_on": [],
   "tags": ["vercel", "mcp", "deploy", "devops", "claude-code"],
-  "owner": "Helbert Paranhos / Strat Academy",
-  "updated": "2026-06-09"
+  "owner": "Helbert Paranhos",
+  "updated": "2026-12-29"
 }

@@ -3,7 +3,7 @@
 **Date:** 2026-06-09
 **Environment:** Node 22 · Windows 11
 **Server:** `node dist/index.js` (stdio, JSON-RPC)
-**Account:** live Vercel account (`strat-aibr`, team scope), `VERCEL_READONLY` toggled per case
+**Account:** live Vercel account (team scope), `VERCEL_READONLY` toggled per case
 
 ## Method
 

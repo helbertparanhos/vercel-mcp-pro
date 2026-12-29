@@ -42,7 +42,7 @@ export const projectTools = [
       name: z.string().describe("Project name (lowercase, hyphenated)."),
       framework: z.string().nullable().optional().describe("Framework preset, e.g. 'nextjs'."),
       gitRepository: z
-        .record(z.any())
+        .record(z.string(), z.any())
         .optional()
         .describe("Connect a repo: { type:'github'|'gitlab'|'bitbucket', repo:'org/name' }."),
       buildCommand: z.string().nullable().optional(),
@@ -51,7 +51,7 @@ export const projectTools = [
       outputDirectory: z.string().nullable().optional(),
       rootDirectory: z.string().nullable().optional(),
       environmentVariables: z
-        .array(z.record(z.any()))
+        .array(z.record(z.string(), z.any()))
         .optional()
         .describe("Initial env vars [{ key, value, type, target }]."),
       teamId: teamIdParam,

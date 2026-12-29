@@ -3,7 +3,7 @@
   "name": "io.github.helbertparanhos/vercel-mcp-pro",
   "description": "Complete Vercel MCP: deploys, logs, projects, env, domains, DNS, certs via the full REST API",
   "title": "Vercel MCP Pro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/helbertparanhos/vercel-mcp-pro",
     "source": "github"
@@ -13,7 +13,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "vercel-mcp-pro",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         {

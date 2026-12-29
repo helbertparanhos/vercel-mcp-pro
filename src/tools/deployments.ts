@@ -54,17 +54,17 @@ export const deploymentTools = [
       project: z.string().optional().describe("Project id (if different from name)."),
       target: z.enum(["production", "preview", "staging"]).optional().describe("Deploy target."),
       gitSource: z
-        .record(z.any())
+        .record(z.string(), z.any())
         .optional()
         .describe(
           "Git source, e.g. { type: 'github', repoId: 123, ref: 'main' } or { type:'github', org, repo, ref }."
         ),
       files: z
-        .array(z.record(z.any()))
+        .array(z.record(z.string(), z.any()))
         .optional()
         .describe("Inline files [{ file, data }] for file-based deploys."),
-      meta: z.record(z.any()).optional().describe("Arbitrary metadata key/values."),
-      projectSettings: z.record(z.any()).optional().describe("Override project build settings."),
+      meta: z.record(z.string(), z.any()).optional().describe("Arbitrary metadata key/values."),
+      projectSettings: z.record(z.string(), z.any()).optional().describe("Override project build settings."),
       teamId: teamIdParam,
       slug: teamSlugParam,
     }),

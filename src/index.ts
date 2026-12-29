@@ -52,7 +52,7 @@ const listing = active.map(toListing);
 
 // ── Server ───────────────────────────────────────────────────────────────────
 const server = new Server(
-  { name: "vercel-mcp-pro", version: "1.0.0" },
+  { name: "vercel-mcp-pro", version: "1.0.1" },
   { capabilities: { tools: {} } }
 );
 
