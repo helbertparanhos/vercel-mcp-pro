@@ -50,7 +50,7 @@ export const integrationTools = [
         .min(1)
         .describe("Which log sources to drain."),
       projectIds: z.array(z.string()).optional().describe("Limit to specific projects."),
-      headers: z.record(z.string()).optional().describe("Custom headers to send."),
+      headers: z.record(z.string(), z.string()).optional().describe("Custom headers to send."),
       secret: z.string().optional().describe("Signing secret for verifying delivery."),
       teamId: teamIdParam,
       slug: teamSlugParam,

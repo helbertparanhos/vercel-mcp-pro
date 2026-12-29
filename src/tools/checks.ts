@@ -71,7 +71,7 @@ export const checkTools = [
         .enum(["canceled", "failed", "neutral", "succeeded", "skipped", "stale"])
         .optional(),
       detailsUrl: z.string().optional(),
-      output: z.record(z.any()).optional().describe("Metrics/output object."),
+      output: z.record(z.string(), z.any()).optional().describe("Metrics/output object."),
       teamId: teamIdParam,
       slug: teamSlugParam,
     }),

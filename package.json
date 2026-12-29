@@ -1,6 +1,6 @@
 {
   "name": "vercel-mcp-pro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "mcpName": "io.github.helbertparanhos/vercel-mcp-pro",
   "description": "The most complete Vercel MCP server — 65+ typed tools covering the entire Vercel REST API (deployments, projects, env vars, domains, DNS, aliases, certs, logs, checks, webhooks, edge config, teams) plus a vercel_raw escape hatch and a readonly safety mode.",
   "type": "module",
@@ -31,7 +31,7 @@
     "devops",
     "automation"
   ],
-  "author": "Helbert Paranhos / Strat Academy <contato@helbertparanhos.com.br>",
+  "author": "Helbert Paranhos <contato@helbertparanhos.com.br>",
   "license": "MIT",
   "homepage": "https://github.com/helbertparanhos/vercel-mcp-pro",
   "repository": {
@@ -45,11 +45,10 @@
     "node": ">=18"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.0",
-    "axios": "^1.7.9",
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "axios": "^1.22.0",
     "dotenv": "^16.4.7",
-    "zod": "^3.24.1",
-    "zod-to-json-schema": "^3.24.1"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/node": "^22.10.5",
